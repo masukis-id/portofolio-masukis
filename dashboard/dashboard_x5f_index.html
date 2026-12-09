@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard Monitoring Calon Jamaah Umrah | Muchlis Abada</title>
+<meta name="description" content="Dashboard monitoring calon jamaah umrah - prototype portofolio Muchlis Abada.">
+<style>
+:root{--navy:#0F2A44;--teal:#0E7C7B;--gold:#F2C94C;--bg:#F4F7FB;--line:#DFE6EE;--muted:#657386;--ink:#263445}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+header{background:linear-gradient(120deg,#142846,#24598a);color:#fff;padding:44px 0 36px}
+.kicker{letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;color:#B9D6F4;font-weight:700}
+h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:10px 0} .lead{color:#E1EBF7;max-width:760px}
+.badge{display:inline-block;background:#F2C94C;color:#142846;font-weight:800;padding:6px 12px;border-radius:999px;font-size:.8rem;margin-top:12px}
+main{padding:28px 0 50px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 5px 18px #18365a0a}
+h2{font-size:1.15rem;color:var(--navy);margin:0 0 10px}.muted{color:var(--muted);font-size:.9rem}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}.kpi strong{display:block;font-size:1.9rem;color:var(--navy)}.kpi span{font-size:.85rem;color:var(--muted)}
+.bar-row{display:grid;grid-template-columns:110px 1fr 40px;gap:10px;align-items:center;margin:8px 0;font-size:.92rem}.track{background:#EEF2F7;border-radius:99px;height:14px;overflow:hidden}.fill{background:var(--teal);height:100%}
+input,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:.88rem}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #EEF2F7;vertical-align:top}th{color:var(--navy)}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:.78rem;font-weight:700;white-space:nowrap}
+.ok{background:#D9EAD3}.warn{background:#FFF3CD}.bad{background:#FCE4E4}.info{background:#EAF3FB}
+.progress{height:14px;background:#EEF2F7;border-radius:99px;overflow:hidden}.progress div{height:100%;width:41.7%;background:var(--teal)}
+.notice{border-left:4px solid var(--teal);background:#F0F8F7;padding:12px 14px;border-radius:0 10px 10px 0;font-size:.9rem}
+footer{text-align:center;color:var(--muted);padding:22px;font-size:.85rem}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}.filters{grid-template-columns:1fr 1fr}.bar-row{grid-template-columns:90px 1fr 32px}table{font-size:.8rem}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="kicker">Portofolio &middot; Muchlis Abada (@masukis)</div><h1>Dashboard Monitoring Calon Jamaah Umrah</h1><p class="lead">Ringkasan sumber prospek, tahapan komunikasi, jadwal follow-up, dan status pendaftaran menggunakan data simulasi.</p><span class="badge">PROTOTYPE &mdash; Data Simulasi, Bukan Data Jamaah Asli</span></div></header>
+<main class="wrap">
+<div class="kpis">
+<div class="kpi"><strong id="kTotal">12</strong><span>Jumlah Calon Jamaah</span></div>
+<div class="kpi"><strong>5</strong><span>Dokumen Lengkap</span></div>
+<div class="kpi"><strong>3</strong><span>Sudah Lunas</span></div>
+<div class="kpi"><strong>6</strong><span>Perlu Follow-up</span></div>
+</div>
+<div class="card"><h2>Konversi Pendaftaran</h2><p><strong>41,7%</strong> &mdash; 5 dari 12 calon jamaah dokumennya lengkap.</p><div class="progress"><div></div></div><p class="muted">Rumus: Dokumen Lengkap / Total Calon Jamaah.</p></div>
+<div class="card"><h2>Sumber Prospek</h2>
+<div class="bar-row"><span>Instagram</span><div class="track"><div class="fill" style="width:100%"></div></div><b>4</b></div>
+<div class="bar-row"><span>WhatsApp</span><div class="track"><div class="fill" style="width:75%"></div></div><b>3</b></div>
+<div class="bar-row"><span>Threads</span><div class="track"><div class="fill" style="width:75%"></div></div><b>3</b></div>
+<div class="bar-row"><span>Referral</span><div class="track"><div class="fill" style="width:50%"></div></div><b>2</b></div></div>
+<div class="card"><h2>Status Komunikasi / Follow-up</h2>
+<div class="bar-row"><span>Belum Dihubungi</span><div class="track"><div class="fill" style="width:75%"></div></div><b>3</b></div>
+<div class="bar-row"><span>Menunggu Balasan</span><div class="track"><div class="fill" style="width:75%"></div></div><b>3</b></div>
+<div class="bar-row"><span>Jadwal Call</span><div class="track"><div class="fill" style="width:50%"></div></div><b>2</b></div>
+<div class="bar-row"><span>Sudah Dihubungi</span><div class="track"><div class="fill" style="width:100%"></div></div><b>4</b></div></div>
+<div class="card"><h2>Keberangkatan</h2>
+<div class="bar-row"><span>12 Jan 2027</span><div class="track"><div class="fill" style="width:100%"></div></div><b>4</b></div>
+<div class="bar-row"><span>20 Feb 2027</span><div class="track"><div class="fill" style="width:100%"></div></div><b>4</b></div>
+<div class="bar-row"><span>15 Mar 2027</span><div class="track"><div class="fill" style="width:100%"></div></div><b>4</b></div></div>
+<div class="card"><h2>Prioritas Follow-up Hari Ini</h2><p>Hubungi dulu yang <strong>Belum Dihubungi</strong>, lalu <strong>Menunggu Balasan</strong>.</p><ul>
+<li><strong>Dewi Lestari</strong> &mdash; Belum Dihubungi, dokumen kurang vaksin, belum bayar.</li>
+<li><strong>Andi Pratama</strong> &mdash; Belum Dihubungi, tanya cicilan, kirim simulasi.</li>
+<li><strong>Rizky Ramadhan</strong> &mdash; Belum Dihubungi, baru tanya harga, belum isi form.</li>
+<li><strong>Siti Rahmawati</strong> &mdash; Menunggu Balasan, menunggu scan paspor baru.</li>
+<li><strong>Rina Kartika</strong> &mdash; Menunggu Balasan, minta invoice pelunasan.</li>
+<li><strong>Yusuf Maulana</strong> &mdash; Menunggu Balasan, paspor expired, proses perpanjang.</li></ul></div>
+<div class="card"><h2>Tabel Calon Jamaah</h2>
+<div class="filters">
+<input id="q" placeholder="Cari nama / no. registrasi...">
+<select id="fDok"><option value="">Semua Dokumen</option><option>Lengkap</option><option>Dalam Proses</option><option>Kurang</option></select>
+<select id="fBayar"><option value="">Semua Pembayaran</option><option>Lunas</option><option>DP 50%</option><option>DP 30%</option><option>Belum Bayar</option></select>
+<select id="fFollow"><option value="">Semua Follow-up</option><option>Belum Dihubungi</option><option>Menunggu Balasan</option><option>Jadwal Call</option><option>Sudah Dihubungi</option></select>
+</div>
+<p class="muted" id="count">Menampilkan 12 dari 12</p>
+<div style="overflow-x:auto"><table><thead><tr><th>No. Registrasi</th><th>Nama</th><th>Dokumen</th><th>Pembayaran</th><th>Keberangkatan</th><th>Follow-up</th><th>Paket</th><th>Sumber</th></tr></thead>
+<tbody id="rows"></tbody></table></div></div>
+<div class="notice">Ini PROTOTYPE portofolio dengan data simulasi. Untuk pemakaian nyata, ganti data simulasi dengan data jamaah sebenarnya dan atur akses terbatas.</div>
+</main>
+<footer>&copy; Muchlis Abada (@masukis) &middot; Dashboard Monitoring Calon Jamaah Umrah &middot; Prototype Portofolio</footer>
+<script>
+const data=[
+["UMR-2026-001","Ahmad Fauzi","Lengkap","Lunas","12 Jan 2027","Sudah Dihubungi","Paket 9 Hari","Instagram"],
+["UMR-2026-002","Siti Rahmawati","Kurang: Paspor","DP 30%","12 Jan 2027","Menunggu Balasan","Paket 9 Hari","WhatsApp"],
+["UMR-2026-003","Budi Santoso","Lengkap","DP 50%","20 Feb 2027","Jadwal Call","Paket 12 Hari","Threads"],
+["UMR-2026-004","Dewi Lestari","Kurang: Vaksin","Belum Bayar","20 Feb 2027","Belum Dihubungi","Paket 9 Hari","Instagram"],
+["UMR-2026-005","Hendra Wijaya","Dalam Proses","DP 30%","15 Mar 2027","Sudah Dihubungi","Paket 12 Hari","Referral"],
+["UMR-2026-006","Nur Aisyah","Lengkap","Lunas","15 Mar 2027","Sudah Dihubungi","Paket 9 Hari","WhatsApp"],
+["UMR-2026-007","Rina Kartika","Kurang: KTP","DP 50%","12 Jan 2027","Menunggu Balasan","Paket 9 Hari","Threads"],
+["UMR-2026-008","Andi Pratama","Dalam Proses","Belum Bayar","20 Feb 2027","Belum Dihubungi","Paket 12 Hari","Instagram"],
+["UMR-2026-009","Fatimah Zahra","Lengkap","DP 50%","15 Mar 2027","Jadwal Call","Paket 12 Hari","Referral"],
+["UMR-2026-010","Yusuf Maulana","Kurang: Paspor","DP 30%","15 Mar 2027","Menunggu Balasan","Paket 9 Hari","WhatsApp"],
+["UMR-2026-011","Lina Marlina","Lengkap","Lunas","12 Jan 2027","Sudah Dihubungi","Paket 9 Hari","Instagram"],
+["UMR-2026-012","Rizky Ramadhan","Dalam Proses","Belum Bayar","20 Feb 2027","Belum Dihubungi","Paket 9 Hari","Threads"]];
+function pill(v,good,bad){let c="info";if(good.includes(v))c="ok";else if(bad.includes(v))c="bad";else if(v.includes("Kurang")||v.includes("DP")||v.includes("Menunggu")||v.includes("Dalam"))c="warn";return '<span class="pill '+c+'">'+v+'</span>';}
+function render(){const q=document.getElementById("q").value.toLowerCase();const d=document.getElementById("fDok").value;const b=document.getElementById("fBayar").value;const f=document.getElementById("fFollow").value;
+const rows=data.filter(r=> (r[0]+r[1]).toLowerCase().includes(q) && (!d||r[2].includes(d)) && (!b||r[3]===b) && (!f||r[5]===f));
+document.getElementById("rows").innerHTML=rows.map(r=>"<tr><td>"+r[0]+"</td><td><strong>"+r[1]+"</strong></td><td>"+pill(r[2],["Lengkap"],["Kurang"])+"</td><td>"+pill(r[3],["Lunas"],["Belum Bayar"])+"</td><td>"+r[4]+"</td><td>"+pill(r[5],["Sudah Dihubungi"],["Belum Dihubungi"])+"</td><td>"+r[6]+"</td><td>"+r[7]+"</td></tr>").join("");
+document.getElementById("count").textContent="Menampilkan "+rows.length+" dari 12";}
+["q","fDok","fBayar","fFollow"].forEach(id=>document.getElementById(id).addEventListener("input",render));render();
+</script></body></html>
